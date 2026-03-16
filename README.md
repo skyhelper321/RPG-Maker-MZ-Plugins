@@ -1,2 +1,2 @@
-# RPG-MZ-Plugins
+# RPGツクールMZ Plugin置き場
 作ったPluginの中で汎用性がありそうなものの置き場所
